@@ -1,0 +1,17 @@
+html, body {
+    margin: 10px;
+    height: 100%;
+}
+
+.container {
+    background-color: #c64;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container > div {
+    background-color: rgb(56, 119, 255);
+    height: 50px;
+    border: 2px solid black;
+    flex: 1 1 50px;
+}
