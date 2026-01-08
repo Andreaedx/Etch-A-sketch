@@ -5,6 +5,8 @@ function buildGrid(size){
 
     const gridContainer = document.querySelector(".grid-container");
 
+    gridContainer.textContent = "";
+
     for(let i = 0; i < totalGridSize; i++){
         const grid = document.createElement("div");
         grid.style.flexBasis = `${side}px`;
@@ -20,5 +22,15 @@ function buildGrid(size){
     }
 }
 buildGrid(16);
+
+const changeBtn = document.querySelector(".changeBtn");
+changeBtn.addEventListener("click", () => {
+    const customValue = prompt("Choose the grid size, Enter number from 1 - 10");
+    if(!(customValue < 1 || customValue > 100)){
+        buildGrid(customValue);
+    }else {
+        alert("value must be within the range!");
+    }
+})
 
 
