@@ -1,17 +1,30 @@
 html, body {
     margin: 10px;
-    height: 100%;
 }
 
-.container {
-    background-color: #c64;
+.grid-container {
+    box-sizing: border-box;
+    width: 602px;
+    height: 602px;
+    margin: 10px;
+    border: 1px solid black;
     display: flex;
     flex-wrap: wrap;
 }
 
-.container > div {
-    background-color: rgb(56, 119, 255);
-    height: 50px;
-    border: 2px solid black;
-    flex: 1 1 50px;
+.grid {
+    box-sizing: border-box;
 }
+
+.changeColor {
+    background-color: yellow;
+}
+
+.changeBtn {
+    background-color: rgb(56, 130, 190);
+    border-radius: 6px;
+    color: white;
+    border-color: white;
+}
+
+
