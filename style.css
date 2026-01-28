@@ -16,10 +16,6 @@ html, body {
     box-sizing: border-box;
 }
 
-.changeColor {
-    background-color: yellow;
-}
-
 .changeBtn {
     background-color: rgb(56, 130, 190);
     border-radius: 6px;
